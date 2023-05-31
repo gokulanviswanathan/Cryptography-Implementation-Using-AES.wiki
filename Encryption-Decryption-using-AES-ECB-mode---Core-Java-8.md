@@ -21,9 +21,8 @@ Part of test coverage, JUnit test cases will be added to this repository later i
 ## Screenshots
 
 ### Encryption
-
-[Encryption process](https://github.com/gokulanviswanathan/Cryptography-Implementation-Using-AES/blob/master/Encryption-1.JPG)
+![Encryption process](https://github.com/gokulanviswanathan/Cryptography-Implementation-Using-AES/blob/master/Encryption-1.JPG)
 
 ### Decryption
 
-[Decryption process](https://github.com/gokulanviswanathan/Cryptography-Implementation-Using-AES/blob/master/Decryption-1.JPG)
+![Decryption process](https://github.com/gokulanviswanathan/Cryptography-Implementation-Using-AES/blob/master/Decryption-1.JPG)
