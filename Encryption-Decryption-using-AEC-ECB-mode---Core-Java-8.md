@@ -13,7 +13,7 @@ Code is runnable on a standalone PC having Java 1.8, STS IDE, Postman Client
 3.	Do Maven -> Update project
 4.	Do Maven build of the micro-services module
 5.	Run micro-service module
-6.	Use cURL-commands.txt, import the curl into Postman client.
+6.	Use [cURL-commands.txt](https://github.com/gokulanviswanathan/Cryptography-Implementation-Using-AES/blob/master/cURL-commands.txt), import the curl into Postman client.
 
 ## Out of Scope
 Part of test coverage, JUnit test cases will be added to this repository later in sometime
